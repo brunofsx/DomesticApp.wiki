@@ -1,12 +1,12 @@
 # App Domésticas – Esboço Conceitual
 Considere um sistema online de app móvel usado para contratar serviços de domésticas. Esta aplicação realizará basicamente uma interface entre clientes (contratantes)  e prestadores de serviços (contratados).
-Nessa aplicação, as domésticas (prestadores de serviços) deverão ser capazes de catalogar seus serviços no sistema, informando o tipo de serviço doméstico efetuado, o valor cobrado, a região de atuação, uma pequena agenda de serviço, além de algumas observações que julgarem pertinentes. Já o cliente, deve ser capaz de visualizar os serviços catalogados na região de sua escolha, contratar o serviço doméstico que desejar (e que esteja disponível) e posteriormente avaliar o serviço da doméstica contratada.
-Cada cliente, prestador de serviço e transação deverão ser identificados por um código específico.
-Cada transação apresentará cartão (crédito e débito) e dinheiro como formas únicas de pagamento.
-O prestador de serviços deverá inserir em sua agenda de serviços os horários e os dias do calendário em que está disposto a trabalhar. Esta agenda poderá ser alterada pelo prestador.
-Para que um serviço seja contratado, ambas as partes (cliente e prestador) precisam anuir. Portanto, ao solicitar um serviço doméstico qualquer, é necessário que o cliente espere o consentimento do prestador (prazo máximo de 1h?).
-Caso o prestador não consinta com a solicitação dentro do prazo máximo, o cliente será liberado da transação para assim buscar um outro prestador no catálogo.
-Caso o prestador de serviços não cumpra sua responsabilidade, esse receberá uma punição. O mesmo ocorrerá com o cliente que fizer o mesmo.
+Para cadastrar-se na plataforma, o usuário deverá fornecer seu nome completo, um E-mail, um CPF válido, data de nascimento, seu logradouro, número de telefone e/ou celular, um login e uma senha. 
+Para utilizar a plataforma, os usuários deverão pagar uma taxa mensal. Para tal, eles deverão informar um número válido de cartão de crédito (do qual será descontado a taxa) ou emitir um boleto e pagá-lo. A fim de manter seu cadastro ativo, o usuário deverá mensalmente pagar essa taxa.
+Nessa aplicação, as domésticas (prestadores de serviços) deverão ser capazes de catalogar seus serviços no sistema, informando o tipo de serviço doméstico efetuado, o valor cobrado, a região de atuação e algumas observações que julgarem pertinentes. Além disso, a doméstica deve ser capaz de organizar um pequeno book, contendo neste informações acerca dos dias e os horários da semana em que seus serviços estarão disponíveis. Esse book poderá ser alterado a qualquer pela doméstica e deverá ser atualizado semanalmente por ela.
+Já o cliente, deve ser capaz de visualizar os serviços catalogados na região de sua escolha, contratar o serviço doméstico que desejar (e que esteja disponível) e posteriormente avaliar o serviço da doméstica contratada.
+Cada cliente, prestador de serviços e transação deverão ser identificados por um código específico.
+Para que um serviço seja contratado, ambas as partes (cliente e prestador) precisam anuir. Portanto, ao solicitar um serviço doméstico qualquer, é necessário que o cliente entre em contato com a doméstica através do sistema de mensagens do app e marque um horário em sua agenda.
+Ao final de cada “deal”, tanto o cliente quanto o poderão se avaliar.
 
 ##  Diagrama de classes de domínio
 ![](https://user-images.githubusercontent.com/11764088/54093543-a29edc00-4377-11e9-8334-8496ca926ec9.jpg)

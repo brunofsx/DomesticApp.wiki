@@ -1,11 +1,14 @@
 # App Domésticas – Esboço Conceitual
-Considere um sistema online de app móvel usado para contratar serviços de domésticas. Esta aplicação realizará basicamente uma interface entre clientes (contratantes)  e prestadores de serviços (contratados).
+Considere um sistema online de app móvel usado para contratar serviços de domésticas. Esta aplicação realizará basicamente uma interface entre clientes (contratantes) e prestadores de serviços (contratados).
 Para cadastrar-se na plataforma, o usuário deverá fornecer seu nome completo, um E-mail, um CPF válido, data de nascimento, seu logradouro, número de telefone e/ou celular, um login e uma senha. 
-Para utilizar a plataforma, os usuários deverão pagar uma taxa mensal. Para tal, eles deverão informar um número válido de cartão de crédito (do qual será descontado a taxa) ou emitir um boleto e pagá-lo. A fim de manter seu cadastro ativo, o usuário deverá mensalmente pagar essa taxa.
-Nessa aplicação, as domésticas (prestadores de serviços) deverão ser capazes de catalogar seus serviços no sistema, informando o tipo de serviço doméstico efetuado, o valor cobrado, a região de atuação e algumas observações que julgarem pertinentes. Além disso, a doméstica deve ser capaz de organizar um pequeno book, contendo neste informações acerca dos dias e os horários da semana em que seus serviços estarão disponíveis. Esse book poderá ser alterado a qualquer pela doméstica e deverá ser atualizado semanalmente por ela.
-Já o cliente, deve ser capaz de visualizar os serviços catalogados na região de sua escolha, contratar o serviço doméstico que desejar (e que esteja disponível) e posteriormente avaliar o serviço da doméstica contratada.
-Cada cliente, prestador de serviços e transação deverão ser identificados por um código específico.
-Para que um serviço seja contratado, ambas as partes (cliente e prestador) precisam anuir. Portanto, ao solicitar um serviço doméstico qualquer, é necessário que o cliente entre em contato com a doméstica através do sistema de mensagens do app e marque um horário em sua agenda.
+Para os usuários contratantes dos serviços o aplicativo será gratuito.
+
+Nessa aplicação o cliente será capaz de adicionar uma faxina para orçamento, após isso ele deverá esperar o contato de profissionais interessados em realizar o serviço. Conforme as propostas forem aparecendo para o cliente contratante, ele poderá visualizar o perfil e valores oferecidos pelos prestadores.
+
+Para o prestador será disponível uma aba com os serviços disponíveis e poderá acessa-los para fazer o orçamento e enviar para o cliente. Após o envio, caso o cliente responda de forma positiva o orçamento enviado, o perfil tanto do cliente, quanto do prestador ficarão disponíveis para troca de mensagens.
+
+Para cada orçamento aceito, o valor de até 10% do serviço será cobrado do prestador. Ao final de todo mês a soma de todos os serviços prestados será enviados em forma de boleto pelo aplicativo.
+
 Ao final de cada “deal”, tanto o cliente quanto o poderão se avaliar.
 
 ##  Diagrama de classes de domínio

@@ -1,0 +1,1 @@
+Diagrama de sequência do caso de uso Realizar cadastro cliente

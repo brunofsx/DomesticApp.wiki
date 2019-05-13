@@ -12,7 +12,7 @@ Para cada orçamento aceito, o valor de até 10% do serviço será cobrado do pr
 Ao final de cada “deal”, tanto o cliente quanto o poderão se avaliar.
 
 ##  Diagrama de classes de domínio
-![dominio](https://user-images.githubusercontent.com/48225559/57594013-65400180-7514-11e9-886b-1a0aaac08900.png)
+![dominio](https://user-images.githubusercontent.com/48225559/57594425-62461080-7516-11e9-9010-a89c4b68fc0c.png)
 
 ## Diagrama de caso de uso
 ![Diagram 2019-05-12 22-51-29](https://user-images.githubusercontent.com/48225559/57593831-9ec43d00-7513-11e9-9eac-ac2fa8d311af.png)

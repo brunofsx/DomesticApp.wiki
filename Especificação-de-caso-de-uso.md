@@ -1,4 +1,6 @@
-![Caso de uso1-1](https://user-images.githubusercontent.com/11764088/57582933-671cad00-74a1-11e9-9fb4-2f223e29f695.jpg)
-![Caso de uso1-2](https://user-images.githubusercontent.com/11764088/57582937-684dda00-74a1-11e9-9ad1-3779c32fc8c6.jpg)
+Responsavel: Wallace Felix
+![Caso-de-uso-DEFAULT](https://user-images.githubusercontent.com/11764088/57742608-2f2b8a80-7698-11e9-9b89-dc77d3f04076.jpg)
 
-![Caso de uso DEFAULT-1](https://user-images.githubusercontent.com/11764088/56477759-6a62e100-647f-11e9-832c-a59dae775876.jpg)
+Responsavel: Bruno Frenedozo Soave
+![966d6ffabfbb7097855ad6a9507cbf37-0](https://user-images.githubusercontent.com/11764088/57742611-318de480-7698-11e9-887d-9c31a38cc168.jpg)
+![966d6ffabfbb7097855ad6a9507cbf37-1](https://user-images.githubusercontent.com/11764088/57742615-3488d500-7698-11e9-8093-85a744ccbf83.jpg)

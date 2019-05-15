@@ -15,4 +15,4 @@ Ao final de cada “deal”, tanto o cliente quanto o poderão se avaliar.
 ![dominio](https://user-images.githubusercontent.com/48225559/57594425-62461080-7516-11e9-9010-a89c4b68fc0c.png)
 
 ## Diagrama de caso de uso
-![UseCaseDiagram1](https://user-images.githubusercontent.com/11764088/57744715-c0066400-76a0-11e9-941c-b7828779b26e.jpg)
+![UseCaseDiagram1](https://user-images.githubusercontent.com/11764088/57745453-8f73f980-76a3-11e9-8caa-51c9ec33a9ff.jpg)
